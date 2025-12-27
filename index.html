@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escena 3D Interactiva - Three.js</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            overflow: hidden;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            font-family: 'Arial', sans-serif;
+        }
+        
+        canvas {
+            display: block;
+        }
+        
+        .info {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: white;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .info h1 {
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+        
+        .info p {
+            margin: 4px 0;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="info">
+        <h1>🎨 Escena 3D Interactiva</h1>
+        <p>Sistema Solar Abstracto</p>
+        <p>Three.js | WebGL</p>
+    </div>
+    
+    <!-- Importar Three.js desde CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Script principal -->
+    <script src="main.js"></script>
+</body>
+</html>
